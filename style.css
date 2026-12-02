@@ -1,0 +1,159 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #6c4ab6;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+/* Navigation */
+nav {
+    background-color: #3d286b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d9c8ff;
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 30px;
+    width: 85%;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #dddddd;
+}
+
+h2 {
+    color: #6c4ab6;
+    margin-bottom: 15px;
+}
+
+/* Welcome Section */
+main > section:first-child {
+    text-align: center;
+}
+
+/* About Section */
+#about {
+    text-align: center;
+}
+
+#about img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #b69af0;
+    margin: 15px 0;
+}
+
+/* Projects Section */
+#projects {
+    text-align: center;
+}
+
+#projects h3 {
+    color: #3d286b;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+#projects p {
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+/* Skills Section */
+#skills table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#skills th,
+#skills td {
+    border: 1px solid #b69af0;
+    padding: 12px;
+    text-align: left;
+}
+
+#skills th {
+    background-color: #6c4ab6;
+    color: white;
+}
+
+/* Contact Section */
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    border: 1px solid #b69af0;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#contact button {
+    background-color: #6c4ab6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #3d286b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    section {
+        width: 95%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+}
